@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MS Creation | Graphic Design, Photography & Videography</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="icon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo-container">
+            <img src="logo/Untitled-5-03.png" alt="MS Creation Logo" class="nav-logo">
+            <span class="brand-name">MS <span>Creation</span></span>
+        </a>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#about">About</a>
+            <a href="#contact" class="btn-nav">Contact</a>
+        </nav>
+        <div class="menu-toggle" id="mobile-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <img src="logo/Untitled-5-03.png" alt="MS Creation Emblem" class="hero-logo">
+            <h1>MS <span>Creation</span></h1>
+            <p class="tagline">Graphic Design <span class="dot">•</span> Photography <span class="dot">•</span> Videography</p>
+            <p class="sub-text">Crafting bold visual identities, capturing timeless moments, and producing cinematic stories.</p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Start a Project</a>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+        <div class="container">
+            <h2 class="section-title">What I <span>Do</span></h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">✒️</div>
+                    <h3>Graphic Design</h3>
+                    <p>Custom logos, brand identity systems, social media flyers, posters, and print-ready marketing materials.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📷</div>
+                    <h3>Photography</h3>
+                    <p>Sharp, evocative portraits, events, street scenes, product photography, and professional color grading.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎥</div>
+                    <h3>Videography</h3>
+                    <p>Cinematic edits, promotional reels, event highlights, commercial shoots, and seamless post-production.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section">
+        <div class="container">
+            <h2 class="section-title">Selected <span>Work</span></h2>
+            
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="design">Graphic Design</button>
+                <button class="filter-btn" data-filter="photo">Photography</button>
+                <button class="filter-btn" data-filter="video">Videography</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="design" tabindex="0" role="button" aria-label="View Brand Identity Design">
+                    <img src="pic/design/Artboard 5.png" alt="Brand Identity Design">
+                    <div class="overlay">
+                        <h3>Brand Identity</h3>
+                        <p>Graphic Design</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="photo" tabindex="0" role="button" aria-label="View Urban Photography">
+                    <img src="pic/photography/nine.png" alt="Urban Photography">
+                    <div class="overlay">
+                        <h3>Urban Street Series</h3>
+                        <p>Photography</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="design" tabindex="0" role="button" aria-label="View Poster Design">
+                    <img src="pic/design/shrimal.jpeg" alt="Poster Design">
+                    <div class="overlay">
+                        <h3>Event Poster & Flyer</h3>
+                        <p>Graphic Design</p>
+                    </div>
+                </div>
+
+
+                <div class="portfolio-item" data-category="photo" tabindex="0" role="button" aria-label="View Portrait Shoot">
+                    <img src="pic/photography/cameralk.png" alt="Portrait Shoot">
+                    <div class="overlay">
+                        <h3>Portrait Session</h3>
+                        <p>Photography</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="photo" tabindex="0" role="button" aria-label="View Portrait Session 1">
+                    <img src="pic/photography/thumbnails/1.jpg" data-full="pic/photography/1.png" alt="Portrait Session 1" loading="lazy" decoding="async">
+                    <div class="overlay">
+                        <h3>Portrait Session 1</h3>
+                        <p>Photography</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="photo" tabindex="0" role="button" aria-label="View Portrait Session 2">
+                    <img src="pic/photography/thumbnails/2.jpg" data-full="pic/photography/2.png" alt="Portrait Session 2" loading="lazy" decoding="async">
+                    <div class="overlay">
+                        <h3>Portrait Session 2</h3>
+                        <p>Photography</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="photo" tabindex="0" role="button" aria-label="View Portrait Session 4">
+                    <img src="pic/photography/thumbnails/4.jpg" data-full="pic/photography/4.png" alt="Portrait Session 4" loading="lazy" decoding="async">
+                    <div class="overlay">
+                        <h3>Portrait Session 4</h3>
+                        <p>Photography</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="photo" tabindex="0" role="button" aria-label="View Portrait Session 5">
+                    <img src="pic/photography/thumbnails/5.jpg" data-full="pic/photography/5.png" alt="Portrait Session 5" loading="lazy" decoding="async">
+                    <div class="overlay">
+                        <h3>Portrait Session 5</h3>
+                        <p>Photography</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="photo" tabindex="0" role="button" aria-label="View Portrait Session 6">
+                    <img src="pic/photography/thumbnails/6.jpg" data-full="pic/photography/6.png" alt="Portrait Session 6" loading="lazy" decoding="async">
+                    <div class="overlay">
+                        <h3>Portrait Session 6</h3>
+                        <p>Photography</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="image-modal" id="imageModal" aria-hidden="true">
+                <button class="modal-close" type="button" aria-label="Close image">&times;</button>
+                <img class="modal-image" id="modalImage" src="" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container about-container">
+            <div class="about-image">
+                <img src="logo/Untitled-5-03.png" alt="MS Creation Brand">
+            </div>
+            <div class="about-text">
+                <h2 class="section-title left">About <span>MS Creation</span></h2>
+                <p>I am a multi-disciplinary creative combining precision graphic design with dynamic photography and videography. Whether you need a standout brand logo, high-impact promotional visuals, or cinematic coverage for an event, MS Creation brings ideas to life with clarity and style.</p>
+                <div class="skills-list">
+                    <span>Adobe Photoshop</span>
+                    <span>Adobe Illustrator</span>
+                    <span>Premiere Pro</span>
+                    <span>Lightroom</span>
+                    <span>Color Grading</span>
+                    <span>Brand Strategy</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="contact-layout">
+                <div class="contact-intro">
+                    <p class="contact-kicker">LET'S CREATE SOMETHING</p>
+                    <h2 class="section-title left">Have a project?<br><span>Let's talk.</span></h2>
+                    <p class="contact-subtitle">Tell me what you have in mind. Send a project enquiry and we'll continue the conversation on WhatsApp.</p>
+                    <a class="contact-whatsapp" href="https://wa.me/94703526631" target="_blank" rel="noopener noreferrer">
+                        Chat directly on WhatsApp <span aria-hidden="true">&rarr;</span>
+                    </a>
+                    <p class="contact-number">WhatsApp: +94 70 352 6631</p>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <h3>Start a project enquiry</h3>
+                    <label for="contactName">Your name</label>
+                    <input id="contactName" name="name" type="text" placeholder="e.g. Alex" required>
+                    <label for="contactService">What do you need?</label>
+                    <select id="contactService" name="service" required>
+                        <option value="" disabled selected>Select a service</option>
+                        <option value="Graphic Design">Graphic Design</option>
+                        <option value="Photography">Photography</option>
+                        <option value="Videography">Videography</option>
+                        <option value="Multiple Services">Multiple Services</option>
+                    </select>
+                    <label for="contactMessage">Tell me a little about your project</label>
+                    <textarea id="contactMessage" name="message" rows="4" placeholder="What are you looking to create?" required></textarea>
+                    <button type="submit" class="btn btn-primary">Continue to WhatsApp <span aria-hidden="true">&rarr;</span></button>
+                    <p class="contact-note">WhatsApp will open with your message ready to send.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 <span>MS Creation</span>. All rights reserved.</p>
+            <div class="socials">
+                
+                <a href="#">Facebook</a>
+                <a href="#">YouTube</a>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
